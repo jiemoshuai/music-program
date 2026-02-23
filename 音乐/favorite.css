@@ -1,0 +1,111 @@
+/* 我喜欢的音乐  */
+#favorite-music {
+    position: fixed;
+    top: 60px;
+    left: 200px;
+    right: 0;
+    bottom: 80px;
+    background: white;
+    z-index: 900;
+    overflow-y: auto;
+    padding: 30px;
+}
+.favorite-count {
+    margin-left: 20px;
+    font-size: 14px;
+    color: #999;
+}
+.favorite-table {
+    width: 100%;
+    border-collapse: collapse;/*将表格边框合并，不会出现两条线*/
+    margin-top: 20px;
+}
+.favorite-table th {
+    text-align: left;
+    padding: 12px 8px;
+    border-bottom: 2px solid #e1e1e1;
+    color: #666;
+    font-size: 13px;
+}
+.favorite-table td {
+    padding: 12px 8px;
+    border-bottom: 1px solid #f0f0f0;
+    font-size: 13px;
+    cursor: pointer;
+}
+.favorite-table tr:hover td {
+    background: #f9f9f9;
+}
+.favorite-table .playing td {
+    color: #d43c33;
+    font-weight: 500;
+}
+.favorite-table .remove-btn {
+    cursor: pointer;
+    font-size: 16px;
+}
+.back-from-favorite {
+    padding: 8px 20px;
+    background: #f0f0f0;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 14px;
+}
+.back-from-favorite:hover {
+    background: #e1e1e1;
+}
+
+/* 本地音乐  */
+#local-music {
+    position: fixed;
+    top: 60px;
+    left: 200px;
+    right: 0;
+    bottom: 80px;
+    background: white;
+    z-index: 900;
+    overflow-y: auto;
+    padding: 30px;
+}
+.local-count {
+    margin-left: 20px;
+    font-size: 14px;
+    color: #999;
+}
+.local-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+.local-table th {
+    text-align: left;
+    padding: 12px 8px;
+    border-bottom: 2px solid #e1e1e1;
+    color: #666;
+    font-size: 13px;
+}
+.local-table td {
+    padding: 12px 8px;
+    border-bottom: 1px solid #f0f0f0;
+    font-size: 13px;
+    cursor: pointer;
+}
+.local-table tr:hover td {
+    background: #f9f9f9;
+}
+.local-table .playing td {
+    color: #d43c33;
+    font-weight: 500;
+}
+.back-from-local {
+    padding: 8px 20px;
+    background: #f0f0f0;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 14px;
+}
+.back-from-local:hover {
+    background: #e1e1e1;
+}

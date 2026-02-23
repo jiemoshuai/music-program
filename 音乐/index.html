@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>网易云音乐PC端</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="search.css">
+    <link rel="stylesheet" href="playlist.css">
+    <link rel="stylesheet" href="square.css">
+    <link rel="stylesheet" href="favorite.css">
+</head>
+<body>
+    <!--头部导航栏-->
+    <header class="header">
+        <div class="logo">
+            <img src="https://s1.music.126.net/style/favicon.ico" alt="网易云音乐" class="logo-icon">
+            <span>网易云音乐</span>
+        </div>
+        <div class="search-box">
+            <input type="text" id="search-input" placeholder="搜索你喜欢的音乐，歌手，歌词吧">
+            <button id="search-btn">搜索</button>
+            <div id="search-result-dropdown"></div>
+        </div>
+        <div class="user-info">
+            <div class="avatar">用户</div>
+            <span class="username">音乐爱好者</span>
+        </div>
+    </header>
+
+    <!--侧边栏区域-->
+    <div id="main-container">
+        <aside id="sidebar">
+            <!--主要推荐页面-->
+        <nav class="sidebar-nav">
+            <ul>
+                <li class="sidebar-item active">  <!--让用户明白当前在此页面-->
+                    <span class="icon">🎵</span>
+                    <span class="text">推荐</span>
+                </li>
+                <li class="sidebar-item" id="goto-square">
+                    <span class="icon">🎯</span>
+                    <span class="text">精选</span>
+                </li>
+                <li class="sidebar-item">
+                    <span class="icon">📻</span>
+                    <span class="text">播客</span>
+                </li>
+                <li class="sidebar-item">
+                    <span class="icon">🎬</span>
+                    <span class="text">漫游</span>
+                </li>
+                <li class="sidebar-item">
+                    <span class="icon">👤</span>
+                    <span class="text">关注</span>
+                </li>
+                </ul>
+            </nav>
+
+        <!--我的音乐-->
+        <div class="my-music">
+            <h3 class="sidebar-title">我的</h3>
+            <ul>
+                <li class="sidebar-item">
+                <span class="icon">❤️</span>
+                <span class="text">我喜欢的音乐</span>
+            </li>
+            <li class="sidebar-item">
+                <span class="icon">📁</span>
+                <span class="text">本地音乐</span>
+            </li>
+            <li class="sidebar-item">
+                <span class="icon">⏰</span>
+                <span class="text">最近播放</span>
+            </li>
+            </ul>
+        </div>
+        </aside>
+
+        <main id="content">
+            <!--个性化推荐-->
+            <section class="playlist-section section-A">
+                <div class="playlist-grid" id="personalized-playlist-grid">
+                <div class="playlist-card">
+                    <div class="playlist-cover">
+                        <h3 class="playlist-name">每日推荐</h3>
+                        <div class="playlist-info">  
+                            <p class="playlist-desc">根据你的口味生成</p>
+                        </div>
+                    </div>
+                </div>
+                    <div class="playlist-card">
+                        <div class="playlist-cover">
+                            <h3 class="playlist-name">私人雷达</h3>
+                            <div class="playlist-info">
+                                <p class="playlist-desc">今天从XX开始看起</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="playlist-card">
+                        <div class="playlist-cover">
+                            <h3 class="playlist-name">私人漫游</h3>
+                            <div class="playlist-info">
+                                <p class="playlist-desc">从XX开始无线漫游</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="playlist-card">
+                        <div class="playlist-cover">
+                            <h3 class="playlist-name">欧美流行</h3>
+                            <div class="playlist-info">
+                                <p class="playlist-desc">每日欧美流行推荐</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="playlist-card">
+                        <div class="playlist-cover">
+                            <h3 class="playlist-name">R&B日推</h3>
+                            <div class="playlist-info">
+                                <p class="playlist-desc">根据你的口味生成</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="playlist-card">
+                        <div class="playlist-cover">
+                            <h3 class="playlist-name">华语精选</h3>
+                            <div class="playlist-info">
+                                <p class="playlist-desc">经典华语歌曲</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="playlist-card">
+                        <div class="playlist-cover">
+                            <h3 class="playlist-name">轻音乐</h3>
+                            <div class="playlist-info">
+                                <p class="playlist-desc">放松心情必备</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+            <!--热门推荐-->
+            <section class="playlist-section section-B">
+                <div class="sec-header">
+                    <h2 class="sec-title">推荐歌单</h2>
+                    <a href="#" class="more-link">更多</a>
+                </div>
+                <div class="playlist-grid" id="recommend-playlist-grid">
+                <div class="playlist-card">
+                    <div class="playlist-cover">
+                        <div class="play-count">
+                            <div class="play-icon">▶</div>
+                            <span class="count">123万</span>
+                        </div>
+                    </div>    
+                    <div class="playlist-info">
+                        <p class="playlist-desc">一秒沦陷，前奏超绝的浪漫指南</p>
+                    </div>
+                </div>
+                    <div class="playlist-card">
+                        <div class="playlist-cover">
+                            <div class="play-count">
+                                <div class="play-icon">▶</div>
+                                <span class="count">66万</span>
+                            </div>
+                        </div>    
+                        <div class="playlist-info">
+                            <p class="playlist-desc">人生长恨水长东</p>
+                        </div>
+                    </div>
+                    <div class="playlist-card">
+                        <div class="playlist-cover">
+                            <div class="play-count">
+                                <div class="play-icon">▶</div>
+                                <span class="count">54万</span>
+                            </div>
+                        </div>
+                        <div class="playlist-info">
+                            <p class="playlist-desc">感受耳机里的浪漫</p>
+                        </div>
+                    </div>
+                    <div class="playlist-card">
+                        <div class="playlist-cover">
+                            <div class="play-count">
+                                <div class="play-icon">▶</div>
+                                <span class="count">54万</span>
+                            </div>
+                        </div>    
+                        <div class="playlist-info">
+                            <p class="playlist-desc">全世界直击心灵的经典</p>
+                        </div>
+                    </div>
+                    <div class="playlist-card">
+                        <div class="playlist-cover">
+                            <div class="play-count">
+                                <div class="play-icon">▶</div>
+                                <span class="count">54万</span>
+                            </div>
+                        </div>    
+                        <div class="playlist-info">
+                            <p class="playlist-desc">每首歌都是一个故事</p>
+                        </div>
+                    </div>
+                    <div class="playlist-card">
+                        <div class="playlist-cover">
+                            <div class="play-count">
+                                <div class="play-icon">▶</div>
+                                <span class="count">96万</span>
+                            </div>
+                        </div>   
+                        <div class="playlist-info">
+                            <p class="playlist-desc">生命力拉满的仙曲</p>
+                        </div>
+                    </div>
+                    <div class="playlist-card">
+                        <div class="playlist-cover">
+                            <div class="play-count">
+                                <div class="play-icon">▶</div>
+                                <span class="count">76万</span>
+                            </div>
+                        </div>    
+                        <div class="playlist-info">
+                            <p class="playlist-desc">韩国小甜歌，可爱到冒泡</p>
+                        </div>
+                    </div>
+                    <div class="playlist-card">
+                        <div class="playlist-cover">
+                            <div class="play-count">
+                                <div class="play-icon">▶</div>
+                                <span class="count">44万</span>
+                            </div>
+                        </div>    
+                        <div class="playlist-info">
+                            <p class="playlist-desc">放松心情必备</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            
+            <!--轮播图-->
+            <section class="banner-section">
+                <div class="banner-container">
+                    <div class="banner-slide active">
+                        <img src="" alt="轮播图1" class="banner-img">
+                        <div class="banner-content">
+                            热门推荐
+                        </div>
+                    </div>
+                    <div class="banner-slide">
+                        <img src="" alt="轮播图2" class="banner-img">
+                        <div class="banner-content">
+                            新歌首发
+                        </div>
+                    </div>
+                    <div class="banner-slide">
+                        <img src="" alt="轮播图3" class="banner-img">
+                        <div class="banner-content">
+                            独家歌单
+                        </div>
+                    </div>
+                <div class="banner-dots">
+                    <span class="dot active"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+                <button class="banner-btn prev">❮</button>
+                <button class="banner-btn next">❯</button>
+                </div>
+            </section>
+        </main>
+    </div>
+    <!--   底部播放器   -->
+    <footer id="player" class="player-hidden">
+        <div class="player-container">
+            <div class="song-info">
+                <div class="album-cover">🎵</div>
+                <div class="song-details">
+                    <div class="song-title">未知歌曲</div>
+                    <div class="song-artist">未知歌手</div>
+                </div>    
+            </div>
+            <div class="player-controls">
+                <div class="control-buttons">
+                    <button class="control-btn">⏮</button>
+                    <button class="control-btn">▶</button>
+                    <button class="control-btn">⏭</button>
+                </div>
+            <div class="progress-container">
+                <span class="time">0:00</span>
+                <div class="progress-bar">
+                    <div class="progress" style="width: 0%;"></div>
+                </div>
+                <span class="time">3:45</span>
+            </div>
+            </div>
+            <div class="volume-control">
+                <button class="volume-btn">🔊</button>
+                <input type="range" class="volume-slider" value="80">
+            </div>
+        </div>
+    </footer>
+
+<!--   隐藏页面  -->
+    <!--歌单详情页面-->
+    <div id="playlist-detail" class="detail-hidden">
+        <div class="detail-header">
+            <button class="back-btn">返回</button>
+            <h2>歌单详情</h2>
+        </div>
+        <div class="detail-content">
+            <div class="detail-info">
+                <img id="detail-cover" src="" alt="歌单封面">
+                <div class="detail-text">
+                    <h3 id="detail-name"></h3>
+                    <p id="detail-creator"></p>
+                    <p id="detail-desc"></p>
+                </div>
+            </div>
+            <div class="detail-songs">
+                <table class="song-table">
+                    <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>歌曲</th>
+                            <th>歌手</th>
+                            <th>专辑</th>
+                            <th>时长</th>
+                        </tr>
+                    </thead>
+                    <tbody id="song-list"></tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+    <!--  播放器详情页 -->
+    <div id="play-detail" class="detail-hidden">
+        <div class="detail-header">
+            <button class="back-from-play">返回</button>
+            <h2>正在播放</h2>
+        </div>
+        <div class="play-song-info">
+            <h3 id="play-song-title">RE:love</h3>
+            <p id="play-song-artist">Apink</p>
+        </div>
+        <div class="play-content">
+            <div class="play-left">
+                <div class="play-cover-large">
+                    <img id="play-cover" src="" alt="封面">
+                </div>
+            </div>
+            <div class="play-right">
+                <div class="lyrics-container">
+                    <div class="lyrics-content" id="lyrics-content">
+                        <p class="lyric-line active">我面对的这个世界</p>
+                        <p class="lyric-line">因你而照耀</p>
+                        <p class="lyric-line">将我照耀的爱</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <audio id="audio-player" style="display: none;"></audio>
+    <!--歌单广场-->
+        <div id="playlist-square" class="detail-hidden">
+        <div class="detail-header">
+            <button class="back-from-square">返回</button>
+            <h2>歌单广场</h2>
+        </div>
+        <div class="square-category-tabs">
+            <span class="square-tab active">全部</span>
+            <span class="square-tab">华语</span>
+            <span class="square-tab">欧美</span>
+            <span class="square-tab">流行</span>
+            <span class="square-tab">摇滚</span>
+            <span class="square-tab">民谣</span>
+        </div>
+        <div class="square-grid" id="square-playlist-grid">
+        </div>
+    </div>
+    <!--我喜欢的音乐-->
+    <div id="favorite-music" class="detail-hidden">
+        <div class="detail-header">
+            <button class="back-from-favorite">返回</button>
+            <h2>我喜欢的音乐</h2>
+            <span class="favorite-count">共<span id="favorite-total">0</span>首</span>
+        </div>
+        <div class="favorite-content">
+            <table class="favorite-table">
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>歌曲</th>
+                        <th>歌手</th>
+                        <th>专辑</th>
+                        <th>时长</th>
+                        <th>❤️</th>
+                    </tr>
+                </thead>
+                <tbody id="favorite-song-list"></tbody>
+            </table>
+        </div>
+    </div>
+    <!--本地音乐-->
+    <div id="local-music" class="detail-hidden">
+        <div class="detail-header">
+            <button class="back-from-local">返回</button>
+            <h2>本地音乐</h2>
+            <span class="local-count">共 <span id="local-total">8</span> 首</span>
+        </div>
+        <div class="local-content">
+            <table class="local-table">
+                <thead>
+                 <tr>
+                        <th>#</th>
+                        <th>歌曲</th>
+                        <th>歌手</th>
+                        <th>专辑</th>
+                        <th>时长</th>
+                    </tr>
+                </thead>
+                <tbody id="local-song-list">
+
+                </tbody>
+            </table>
+        </div>
+    </div>
+<script src="scrpit.js"></script>
+</body>
+</html>
